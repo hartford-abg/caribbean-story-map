@@ -85,7 +85,13 @@ $(window).on('load', function() {
   function addBaseMap() {
     var basemap = trySetting('_tileProvider', 'Stamen.TonerLite');
     L.tileLayer.provider(basemap, {
-      maxZoom: 18
+      maxZoom: 18,
+      
+      // Pass the api key to most commonly used parameters
+      apiKey: trySetting('_tileProviderApiKey', ''),
+      apikey: trySetting('_tileProviderApiKey', ''),
+      key: trySetting('_tileProviderApiKey', ''),
+      accessToken: trySetting('_tileProviderApiKey', '')
     }).addTo(map);
   }
 
@@ -305,12 +311,12 @@ $(window).on('load', function() {
           markActiveColor(currentlyInFocus);
 
           // Remove overlay tile layer if needed
-          if (map.hasLayer(overlay)) {
+          if (overlay && map.hasLayer(overlay)) {
             map.removeLayer(overlay);
           }
 
           // Remove GeoJson Overlay tile layer if needed
-          if (map.hasLayer(geoJsonOverlay)) {
+          if (geoJsonOverlay && map.hasLayer(geoJsonOverlay)) {
             map.removeLayer(geoJsonOverlay);
           }
 

@@ -3,6 +3,8 @@
 ## Live links
 - Leaflet Map https://hartford-abg.github.io/caribbean-story-map
 
+- Updated to v. 1.3.2 in December 2026 by Jack Dougherty
+
 Data uploaded in CSV format to GitHub from this temporary worksheet:
 
 - Google Sheets template https://docs.google.com/spreadsheets/d/1Z4PMdsj29IXOCPqpulrcV1DTBTR3wgh5-knyNoJT0ZA/edit#gid=0

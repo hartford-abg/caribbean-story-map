@@ -6,6 +6,7 @@ Storymap Logo,media/abga-logo.png,Path to a logo image
 Google Analytics Tracking ID,,Sample format: UA-5488840-29
 Map Settings,,"For help, see tutorial in HandsOnDataViz.org"
 Basemap Tiles,CartoDB.Voyager,Drop-down menu for background basemap tiles
+Basemap Tiles API Key,cb1_3z9t_1_fa5739ab00708764b9cdcc96,,
 Zoom Controls,bottomright,
 Narrative Background Color,,
 Narrative Text Color,,
